@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>forms</title>
+</head>
+<body>
+  <h1>html forms </h1>
+     <form>
+        <label for ="username">first name :</label>
+        <input name="username" id=""username type ="text" placeholder="name" required> 
+        <label for ="email">email:</label>
+        <input name="email" type ="text" placeholder="email" required
+> 
+      
+      <!--
+      1-always put input inside a form 
+      2- label
+      3- connect label and input for="" and id
+      4-right input type-->
+
+    <br>
+    <label for="date">dateofbirth:</label>
+    <input type="date" name="date" id="date">
+    <br>
+    <label for="resume" >upload your resume:</label>
+    <input  type="file" name="resume" id ="resume" >
+    <br>
+    <label for ="color">colour</label>
+    <input type="color" name="color" id="color" value="#ff000"
+   <br>
+   <label><input type="radio" name="gender" value="male">male</label>
+    <label><input type="radio" name="gender" value="female">female</label>
+     <label><input type="radio" name="gender" value="other">other</label>
+    </form>
+     <br>
+     <p>select hobbies</p>
+     <label><input type="checkbox" name="hobby">gym</label>
+     <label><input type="checkbox" name="hobby">gaming</label>
+     <label><input type="checkbox" name="hobby">dancing</label>
+     <br>
+     <button type="button">sign up</button>
+
+     <button type="reset">click here for reset </button>
+     <button type="proceed">proceed</button>
+     <form>
+      <fieldset>
+        <legend> personal information</legend>
+          
+          <label for="name">name:</label>
+          <input type="text" id="name" required >
+          <br><br>
+           <label for="email"> email</label>
+           <input type="email" id="email" placeholder="email" required 
+      </fieldset>
+     
+      <fieldset>
+        <legend> account details</legend>
+          
+          <label for="password">password</label>
+          <input type="password" id="pw" required >
+         
+          <br><br>
+           <label for="color"> colour</label>
+           <input type="color" id="color">
+        <br></br> 
+        <label for="volume":</label> 
+          <input type="range" name="volume" id ="volume" min="0" max="100" value="50">
+        
+        
+        
+      </fieldset>
+
+      <br>
+      <button type="submit">submit</button>
+      <button type="reset">reset</button>
+
+        </form>
+        
+      
+</body>
+</html>
